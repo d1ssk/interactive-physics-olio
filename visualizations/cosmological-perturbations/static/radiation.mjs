@@ -10,6 +10,7 @@ import {
 } from "./physics.mjs";
 import {
   $,
+  showLoadError,
   bounded,
   el,
   figure,
@@ -229,8 +230,7 @@ export async function radiation(model) {
     } catch (error) {
       if (ticket === historyRequest) {
         if (initial) throw error;
-        $("status").hidden = false;
-        $("status").replaceChildren(tr("fail") + " ", el("a", { href: location.href }, tr("retry")));
+        showLoadError();
         console.error(error);
       }
     }

@@ -16,8 +16,8 @@ the Legendre multiplicity. Polarization is expressed in the tangent basis of the
 omitted by the tight-coupling approximation are zero at that approximation order.
 
 The packaged data are immutable inputs to the regular site build. The wavenumber–time maps and wavenumber cuts use all 240 wavenumbers at 1,001
-log-spaced epochs. Linked time histories and radiation moments use 61 common wavenumbers. The Gaussian radial
-profiles use all 240 input wavenumbers. Angular spectra and source grids retain their
+log-spaced epochs. Linked time histories and radiation moments use 61 common wavenumbers. The site build derives the Gaussian radial
+profiles from the same packaged fields at all 240 input wavenumbers. Angular spectra and source grids retain their
 own integration grids. At high wavenumber and late times the finite hierarchy closure
 and time averaging limit the accuracy of rapidly oscillating radiation moments.
 The real-space band animation samples uniform directions and Gaussian Fourier coefficients
@@ -54,7 +54,6 @@ python pipeline/build_lensing.py
 python pipeline/build_tensor.py
 python pipeline/export_hierarchy.py "$CLASS_SOURCE" public/data public/hierarchy.npz
 python pipeline/package_data.py public/data public/hierarchy.npz
-python pipeline/package_radial.py public/data
 ```
 
 The published model includes CAMB shape comparisons for the comoving CDM density

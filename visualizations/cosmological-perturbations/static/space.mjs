@@ -1,6 +1,7 @@
 import { localSky, photonTables } from "./local-sky.mjs";
 import {
   $,
+  showLoadError,
   bindPlot,
   bounded,
   choices,
@@ -90,8 +91,7 @@ export async function space(m) {
       $("status").hidden = true;
     } catch (error) {
       $(id).value = id === "setup" ? setup : count;
-      $("status").textContent = tr("fail");
-      $("status").hidden = false;
+      showLoadError();
       console.error(error);
     } finally {
       controls.inert = figures.inert = $("time-controls").inert = false;
@@ -545,8 +545,7 @@ async function renderSpace(m, bg, channels, hints, setup, count, change) {
       } catch {
         if (ticket === version) {
           chooser.value = keys[i];
-          $("status").hidden = false;
-          $("status").textContent = tr("fail");
+          showLoadError();
         }
       }
     });

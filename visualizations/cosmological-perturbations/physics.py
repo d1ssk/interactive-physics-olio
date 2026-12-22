@@ -51,17 +51,22 @@ def radial_transfer(k, field, widths, radii):
 
 
 def recombination_radials(order, x):
-    """Scalar E, tensor E and tensor B line-of-sight kernels (positive x)."""
+    """Scalar E, tensor E and tensor B line-of-sight kernels with their observer limits."""
     from scipy.special import spherical_jn
 
+    x = np.asarray(x, dtype=float)
     j = spherical_jn(order, x)
     jp = spherical_jn(order, x, derivative=True)
     fac = (order - 1) * order * (order + 1) * (order + 2)
+    # j_2(x) = x²/15 + O(x⁴); higher orders start at x^order.
+    safe_x = np.where(x == 0, 1.0, x)
+    j_over_x2 = np.where(x == 0, 1 / 15 if order == 2 else 0.0, j / safe_x**2)
+    jp_over_x = np.where(x == 0, 2 / 15 if order == 2 else 0.0, jp / safe_x)
     # Eliminate j'' with the spherical Bessel equation.
     return (
-        np.sqrt(fac) * j / x**2,
-        ((order * (order + 1) + 2) * j / x**2 + 2 * jp / x - 2 * j) / 4,
-        (jp + 2 * j / x) / 2,
+        np.sqrt(fac) * j_over_x2,
+        ((order * (order + 1) + 2) * j_over_x2 + 2 * jp_over_x - 2 * j) / 4,
+        (jp + 2 * j / safe_x) / 2,
     )
 
 

@@ -1,4 +1,4 @@
-import { $, el, ja, link, load, math, note, params, syncLocale, tr, typeset } from "./ui.mjs";
+import { $, showLoadError, el, ja, link, load, math, note, params, syncLocale, tr, typeset } from "./ui.mjs";
 import { background, modes, evolution } from "./views.mjs";
 import { cmb } from "./cmb.mjs";
 import { lightcone3d } from "./lightcone3d.mjs";
@@ -271,11 +271,9 @@ async function main() {
     if (view !== "geometry") modelPanel(m, context);
   }
   await typeset(document.querySelector("main"));
-  $("status").hidden = true;
 }
-$("status").textContent = tr("loading");
+$("loading").textContent = tr("loading");
 main().catch((e) => {
   console.error(e);
-  $("status").hidden = false;
-  $("status").replaceChildren(tr("fail") + " ", el("a", { href: location.href }, tr("retry")));
-});
+  showLoadError();
+}).finally(() => { $("loading").hidden = true; });

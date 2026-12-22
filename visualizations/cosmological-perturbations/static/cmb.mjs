@@ -1,4 +1,4 @@
-import { $, bindPlot, bounded, choices, el, figure, fromList, integer, link, load, math,
+import { $, showLoadError, bindPlot, bounded, choices, el, figure, fromList, integer, link, load, math,
   metrics, nearest, note, num, params, plot, range, select, sync, tr } from "./ui.mjs";
 import { initial } from "./views.mjs";
 
@@ -50,8 +50,7 @@ export async function cmb(m) {
     } catch (error) {
       if (sectorInput.value !== v) return;
       sectorInput.value = sector;
-      $("status").textContent = tr("fail");
-      $("status").hidden = false;
+      showLoadError();
       console.error(error);
     }
   });

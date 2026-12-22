@@ -1,5 +1,6 @@
 import {
   $,
+  showLoadError,
   animate,
   bindPlot,
   bounded,
@@ -201,20 +202,22 @@ export async function modes(m) {
       ["none", ...m.fields],
       q === "h" ? "h_nonu" : q === "delta_g" ? "delta_b" : "none",
     );
-  async function loadSelection() {
+  let selectionVersion = 0;
+  async function updateSelection() {
+    const version = ++selectionVersion;
     const requested = other === "none" || other === q ? [q] : [q, other];
-    await Promise.all(
-      requested.map(async (key) => {
+    try {
+      await Promise.all(requested.map(async (key) => {
         if (!fields.has(key)) fields.set(key, await load("data/map-" + m.fields.indexOf(key) + ".bin"));
-      }),
-    );
-    draw();
-  }
-  function updateSelection() {
-    loadSelection().catch(() => {
-      $("status").replaceChildren(tr("fail") + " ", el("a", { href: location.href }, tr("retry")));
-      $("status").hidden = false;
-    });
+      }));
+      if (version !== selectionVersion) return;
+      draw();
+      $("status").hidden = true;
+    } catch (error) {
+      if (version !== selectionVersion) return;
+      showLoadError();
+      console.error(error);
+    }
   }
   select("quantity", "q", fieldChoices(m.fields, fieldNames), q, (v) => {
     q = v;
@@ -310,7 +313,7 @@ export async function modes(m) {
     return Math.round(frac * (count - 1));
   }
   map.pick((x, y) => set(nearest(m.k, Math.exp(yMin + y * ySpan)), nearestIndex(n, x)));
-  await loadSelection();
+  await updateSelection();
   $("context").append(
     el(
       "p",

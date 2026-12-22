@@ -32,13 +32,15 @@ from pathlib import Path
 import numpy as np
 from classy import Class
 from scipy.interpolate import CubicSpline
-from scipy.special import spherical_jn
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_data import box_resample  # noqa: E402
 from settings import A_MAX, A_MIN, FIDUCIAL, K_PER_RUN, MAP_STRIDE, N_A  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from physics import recombination_radials  # noqa: E402
+
 OUT = ROOT / "public" / "data" / "tensor"
 T0_UK = 2.7255e6
 TRAPZ = getattr(np, "trapezoid", None) or np.trapz
@@ -204,19 +206,8 @@ def main():
     x_t = np.arange(0.0, xmax + 0.05, 0.05)
     transfers = []
     for order in ELLS:
-        j = spherical_jn(int(order), x_t)
-        jp = spherical_jn(int(order), x_t, derivative=True)
-        xs = np.where(x_t > 0, x_t, 1.0)
-        jpp = np.where(
-            x_t > 0,
-            -2 / xs * jp + (order * (order + 1) / xs**2 - 1) * j,
-            (2.0 / 15.0 if order == 2 else 0.0),
-        )
-        jx2 = np.where(x_t > 0, j / xs**2, (1.0 / 15.0 if order == 2 else 0.0))
-        jx1 = np.where(x_t > 0, j / xs, 0.0)
-        radT = np.sqrt(3.0 / 8.0 * (order + 2) * (order + 1) * order * (order - 1)) * jx2
-        radE = 0.25 * (-j + jpp + 2 * jx2 + 4 * np.where(x_t > 0, jp / xs, 0.0))
-        radB = 0.5 * (jp + 2 * jx1)
+        scalar_e, radE, radB = recombination_radials(int(order), x_t)
+        radT = np.sqrt(3.0 / 8.0) * scalar_e
         x = K_FINE[:, None] * (tau0 - t[None, :])
         kernel_t = np.interp(x, x_t, radT) * w
         DT = (FT * kernel_t).sum(1)

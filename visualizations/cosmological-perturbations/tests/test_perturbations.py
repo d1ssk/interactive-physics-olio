@@ -104,6 +104,15 @@ def test_tensor_transfers_reproduce_temperature_polarization_and_cross_spectra()
             np.testing.assert_allclose(power, np.array(spectra[key])[ell - 2], rtol=2e-6)
 
 
+def test_tensor_polarization_kernel_at_observer():
+    for ell in (2, 3, 4):
+        _, electric, magnetic = physics.recombination_radials(ell, np.array([0.0, 1e-9]))
+        assert np.isclose(electric[0], 1 / 5 if ell == 2 else 0)
+        assert magnetic[0] == 0
+        np.testing.assert_allclose(electric[0], electric[1], atol=1e-9)
+        np.testing.assert_allclose(magnetic[0], magnetic[1], atol=1e-9)
+
+
 def test_radial_transform_of_unit_transfer_recovers_gaussian():
     k = np.geomspace(0.0001, 1, 240)
     r = np.arange(0, 201, 5)

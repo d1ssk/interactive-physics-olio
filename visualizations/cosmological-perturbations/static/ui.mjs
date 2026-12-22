@@ -9,6 +9,11 @@ export const el = (tag, attrs = {}, ...children) => {
   return node;
 };
 export const $ = (id) => document.getElementById(id);
+export function showLoadError() {
+  const status = $("status");
+  status.replaceChildren(tr("fail") + " ", el("a", { href: location.href }, tr("retry")));
+  status.hidden = false;
+}
 export function math(tex) {
   const chunks = tex
     .replace(/,\\q?quad\s*/g, ",\\allowbreak")
