@@ -234,3 +234,5 @@ docs/**/app/
 # Common local files
 .DS_Store
 .idea/
+/cosmo_perturb
+/docs/cosmology/cosmological-perturbations/

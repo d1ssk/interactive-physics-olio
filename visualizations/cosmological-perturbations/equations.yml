@@ -1,0 +1,53 @@
+# A term links to the corresponding variable, convention and numerical view.
+moments:
+  - ['\Theta_2', quadrupole]
+  - ['=', null]
+  - ['F_{\gamma2}/4', hierarchy]
+  - ['=', null]
+  - ['\sigma_\gamma/2', stress]
+fluids:
+  - ['\delta_c^{\prime}', density]
+  - ['=', null]
+  - ['-\theta_c', velocity]
+  - ['+\,3\phi^{\prime}', potential]
+gauge:
+  - ['\Delta_c', comoving-density]
+  - ['=', null]
+  - ['\delta_c', density]
+  - ['+\,3\mathcal H\theta_c/k^2', velocity]
+einstein:
+  - ['k^2(\phi-\psi)', potential]
+  - ['=', null]
+  - ['12\pi G a^2\sum_i(\bar\rho_i+\bar p_i)\sigma_i', stress]
+initial:
+  - ['\mathcal R', curvature]
+  - ['=', null]
+  - ['-\phi', potential]
+  - ['-\,\mathcal H\theta_{\rm tot}/k^2', velocity]
+scattering:
+  - ['10P^{(m)}', scattering]
+  - ['=', null]
+  - ['\Theta_2^{(m)}', quadrupole]
+  - ['-\,\sqrt6 E_2^{(m)}', electric]
+opacity:
+  - ['g', visibility]
+  - ['=', null]
+  - ['a n_e\sigma_T', recombination]
+  - ['\,e^{-\kappa}', visibility]
+spin:
+  - ['Q\pm iU', polarization]
+  - ['=', null]
+  - ['\sum_{\ell m} E_\ell^{(m)}\,{}_{\pm2}G_\ell^m', electric]
+  - ['\;\pm i\sum_{\ell m}B_\ell^{(m)}\,{}_{\pm2}G_\ell^m', magnetic]
+tensor:
+  - ['h^{\prime\prime}+2\mathcal Hh^{\prime}+k^2h', tensor]
+  - ['=', null]
+  - ['16\pi Ga^2\Pi^{\rm TT}', neutrinos]
+projection:
+  - ['S_{\rm SW}', sw]
+  - ['=', null]
+  - ['g', visibility]
+  - ['(', null]
+  - ['\Theta_0', monopole]
+  - ['+\,\psi', potential]
+  - [')', null]
