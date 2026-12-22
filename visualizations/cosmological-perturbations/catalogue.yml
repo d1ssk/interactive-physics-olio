@@ -1,0 +1,470 @@
+# id, English, Japanese, symbol, view, preset, derivation, related ids, search aliases,
+# English definition, Japanese definition. TeX is shared by both languages.
+background:
+  scale-factor:
+    - Scale factor and redshift
+    - スケール因子と赤方偏移
+    - 'a=(1+z)^{-1}'
+    - background
+    - a
+    - expansion
+    - [conformal-time, equality]
+    - 'scale factor a redshift z 膨張 赤方偏移'
+    - 'The scale factor relates physical and comoving separations at fixed cosmic time. It is unity today. All spatial lengths here are comoving Mpc.'
+    - '同じ宇宙時刻における固有距離と共動距離の比。現在を 1 とし、このラボでは空間の長さを共動 Mpc で表す。'
+  conformal-time:
+    - Conformal time
+    - 共形時間
+    - '\mathrm d\tau=\mathrm dt/a'
+    - background
+    - tau
+    - expansion
+    - [hubble-radius, visibility]
+    - 'tau τ eta η time 時刻'
+    - 'In units with light speed equal to one, a photon travels one comoving Mpc per Mpc of conformal time. A prime denotes a conformal-time derivative.'
+    - '光速を 1 とすると、光は共形時間 1 Mpc の間に共動距離 1 Mpc を進む。プライムは共形時間微分を表す。'
+  hubble-radius:
+    - Comoving Hubble radius
+    - 共動ハッブル半径
+    - '\mathcal H^{-1}=(aH)^{-1}'
+    - background
+    - conf_H
+    - expansion
+    - [conformal-time, initial]
+    - 'hubble horizon ℋ H 地平線 ハッブル'
+    - 'Compare the inverse comoving wavenumber with the comoving Hubble radius. Their crossing marks a change in the importance of gradient terms. The particle horizon is the integral of the comoving light travel distance.'
+    - '波数の逆数と共動ハッブル半径を比べると、空間勾配の項が重要になる時期が分かる。粒子的地平線の距離は光が進む共動距離の積分で定まる。'
+  sound-horizon:
+    - Sound horizon
+    - 音響地平線
+    - 'r_s(\tau)=\int_0^\tau c_s\,\mathrm d\tau'
+    - background
+    - rs
+    - acoustics
+    - [acoustic, drag, bao]
+    - 'rs sound acoustic horizon 音波'
+    - 'The comoving distance a pressure wave can travel in the tightly coupled photon–baryon fluid. The value at baryon drag sets a characteristic scale for the matter distribution.'
+    - '密結合した光子・バリオン流体を圧力波が進める共動距離。バリオンが光子から力を受けにくくなる時期の値が物質分布に特徴的な長さを残す。'
+  diffusion:
+    - Photon diffusion length
+    - 光子の拡散長
+    - 'k_D^{-1}'
+    - background
+    - lambda_D
+    - acoustics
+    - [tight-coupling, recombination]
+    - 'Silk damping diffusion kD シルク減衰'
+    - 'Random walks transport photons across an acoustic wave and damp short wavelengths. The diffusion length is shown while the optical survival probability is at most one half.'
+    - '光子のランダムウォークが音波の山と谷をならし、短波長の振動を減衰させる。拡散長は無散乱確率が 1/2 に達する時期まで表示する。'
+  equality:
+    - Matter–radiation equality
+    - 物質・放射等密度
+    - '\rho_m=\rho_r'
+    - background
+    - Omega_cdm
+    - expansion
+    - [growth, potential]
+    - 'eq 等価時期 equality radiation'
+    - 'The total nonrelativistic matter and radiation densities coincide. Modes entering the Hubble radius on either side of equality experience different potential histories.'
+    - '非相対論的物質と放射の全エネルギー密度が等しくなる時期。この前後でハッブル半径に入るモードは異なるポテンシャルの時間発展を経験する。'
+  recombination:
+    - Recombination
+    - 再結合
+    - 'x_e=n_e/n_{\rm H}'
+    - background
+    - x_e
+    - opacity
+    - [visibility, drag, quadrupole]
+    - 'decoupling xe electron fraction 電離度 最終散乱'
+    - 'Neutral atoms form and the free-electron density falls. The recombination marker here is the early peak of the visibility per unit conformal time.'
+    - '原子の形成とともに自由電子の密度が低下する。図中の再結合の目印には、共形時間あたりの可視度関数の初期のピークを用いる。'
+  drag:
+    - Baryon drag epoch
+    - バリオン抗力時期
+    - '\tau_d'
+    - background
+    - R_b
+    - acoustics
+    - [sound-horizon, bao]
+    - 'drag baryon ドラッグ'
+    - 'The end of efficient momentum exchange with photons sets the sound horizon inherited by baryons. Its redshift differs from that of the visibility peak.'
+    - '光子との効率的な運動量交換が終わる時期が、バリオンの分布に残る音響地平線を決める。その赤方偏移は可視度のピークと少しずれる。'
+gauge:
+  density:
+    - Density contrast
+    - 密度コントラスト
+    - '\delta_i=\delta\rho_i/\bar\rho_i'
+    - modes
+    - delta_g
+    - gauge
+    - [comoving-density, monopole, growth]
+    - 'delta δ density 密度揺らぎ'
+    - 'The fractional density perturbation of a species on the chosen time slicing. The stored density contrasts use conformal Newtonian gauge.'
+    - '選んだ時間切片上で、各成分の密度のずれを背景密度で割った量。保存した密度コントラストは共形 Newton ゲージの値。'
+  comoving-density:
+    - Comoving density contrast
+    - 共動密度摂動
+    - '\Delta_i=\delta_i+3\mathcal H(1+w_i)\theta_i/k^2'
+    - modes
+    - Delta_c
+    - gauge
+    - [density, velocity, synchronous]
+    - 'Delta Δ CDM gauge invariant comoving ゲージ不変'
+    - 'Combining the Newtonian density contrast and velocity gives the density on slices comoving with that species. For cold dark matter this also provides a comparison with the CDM-comoving synchronous gauge.'
+    - 'Newton ゲージの密度と速度を組み合わせると、その成分と共動する切片上の密度が得られる。冷たい暗黒物質では CDM と共動する同期ゲージとの照合にも使える。'
+  velocity:
+    - Velocity divergence
+    - 速度発散
+    - '\theta_i=i\mathbf k\cdot\mathbf v_i'
+    - modes
+    - v_g
+    - fluids
+    - [dipole, comoving-density, acoustic]
+    - 'theta θ velocity divergence 流速'
+    - 'The divergence measures compression and expansion of a velocity field. The plotted transfer divides by the wavenumber. For photons the result is three times the temperature dipole in the Legendre convention.'
+    - '速度場の収縮と膨張を測る量。図では波数で割った無次元量を用いる。光子の場合、この量は Legendre 規約の温度双極子の 3 倍に等しい。'
+  stress:
+    - Anisotropic stress
+    - 異方性応力
+    - '\sigma_\gamma=2\Theta_2'
+    - modes
+    - shear_g
+    - einstein
+    - [quadrupole, potential, neutrinos]
+    - 'shear sigma σ stress シア'
+    - 'The traceless part of the spatial stress describes directional momentum transport. Photon and neutrino quadrupoles can sustain a difference between the two scalar metric potentials.'
+    - '空間応力の無跡部分が運動量輸送の方向依存性を表す。光子やニュートリノの四重極子は二つのスカラー計量ポテンシャルの差を支える。'
+  potential:
+    - Newtonian metric potentials
+    - Newton ゲージの計量ポテンシャル
+    - '\phi,\;\psi'
+    - modes
+    - psi
+    - einstein
+    - [stress, curvature, isw]
+    - 'phi ψ psi φ Bardeen Newtonian gauge ニュートン 重力ポテンシャル'
+    - 'The time potential drives acceleration; the spatial potential perturbs the spatial curvature. Both coincide with the Bardeen potentials in this gauge.'
+    - '時間成分のポテンシャルは加速度を生み、空間成分のポテンシャルは空間曲率を変える。このゲージではいずれも Bardeen のゲージ不変ポテンシャルに一致する。'
+  curvature:
+    - Comoving curvature perturbation
+    - 共動曲率摂動
+    - '\mathcal R=-\phi-\mathcal H\theta_{\rm tot}/k^2'
+    - modes
+    - R
+    - initial
+    - [initial, potential, comoving-density]
+    - 'R ℛ primordial curvature 曲率'
+    - 'The curvature on total-comoving slices is conserved on sufficiently large scales for the adiabatic growing mode. Each scalar transfer here has unit initial comoving curvature.'
+    - '断熱成長モードでは、全運動量が消える切片の曲率が十分な長波長で保存される。スカラー伝達関数の初期曲率は各波数で 1 に規格化した。'
+  synchronous:
+    - CDM-comoving synchronous gauge
+    - CDM と共動する同期ゲージ
+    - '\theta_c^{\rm syn}=0'
+    - modes
+    - Delta_c
+    - synchronous
+    - [comoving-density, potential, curvature]
+    - 'synchronous gauge h eta η 同期 ゲージ変換'
+    - 'Proper time runs unperturbed along the reference geodesics. Choosing the cold dark matter rest frame removes the residual velocity freedom and gives a common density variable for CLASS and CAMB.'
+    - '基準となる測地線に沿って固有時の摂動が消える。CDM 静止系を選ぶことで速度に関する残余自由度を固定し、CLASS と CAMB を同じ密度変数で照合できる。'
+initial:
+  fourier:
+    - Fourier mode
+    - Fourier モード
+    - '\exp(i\mathbf k\cdot\mathbf x)'
+    - sky
+    - sT0
+    - plane-wave
+    - [svt, hierarchy, bao]
+    - 'k wavevector 波数 波長 フーリエ 実空間'
+    - 'The wavevector sets the spatial period and orientation. Photon momentum direction is a second, independent direction at each position.'
+    - '波数ベクトルは空間パターンの周期と向きを決める。光子の運動量方向は各位置で独立に指定するもう一つの方向である。'
+  svt:
+    - Scalar, vector and tensor modes
+    - スカラー・ベクトル・テンソル分解
+    - 'm=0,\;\pm1,\;\pm2'
+    - sky
+    - sT2
+    - helicity
+    - [fourier, tensor, polarization]
+    - 'SVT helicity m vector ベクトル ヘリシティ'
+    - 'For a fixed wavevector the azimuthal dependence about its axis classifies helicity. In linear theory on an isotropic background the three sectors evolve independently.'
+    - '固定した波数ベクトルを軸とする方位角依存性でヘリシティを分類する。等方的な背景上の線形理論では三つの型は独立に発展する。'
+  initial:
+    - Adiabatic initial conditions
+    - 断熱初期条件
+    - '\delta_i/(1+w_i)=\delta_j/(1+w_j)'
+    - modes
+    - R
+    - initial
+    - [curvature, equality, density]
+    - 'adiabatic growing entropy 断熱 成長モード'
+    - 'On super-Hubble scales the growing mode starts with a common local time shift for all species. The initial relative entropy perturbations vanish.'
+    - 'ハッブル半径を十分に超える成長モードでは、すべての成分が共通の局所的な時刻のずれから出発し、成分間の相対エントロピー摂動は消える。'
+  tensor:
+    - Tensor metric perturbation
+    - テンソル計量摂動
+    - 'h_{ij}^{\rm TT}'
+    - modes
+    - h
+    - tensor
+    - [svt, neutrinos, magnetic]
+    - 'gravitational wave tensor h plus cross 重力波 横波'
+    - 'A transverse traceless metric wave carries two independent polarizations. Compare the unit-initial-amplitude solution with the calculation omitting the tensor response of free-streaming neutrinos.'
+    - '横波・無跡の計量摂動は二つの独立な偏極を持つ。初期振幅を 1 とした解と、自由飛行ニュートリノのテンソル応答を省いた計算を比較できる。'
+matter:
+  growth:
+    - Growth of cold dark matter
+    - 冷たい暗黒物質の成長
+    - '\Delta_c'
+    - modes
+    - Delta_c
+    - fluids
+    - [comoving-density, equality, acoustic]
+    - 'CDM growth structure formation 重力成長'
+    - 'Cold dark matter responds to the metric potential with negligible pressure support. Its growing density mode is approximately proportional to the scale factor during matter domination on sub-Hubble scales.'
+    - '冷たい暗黒物質は圧力の影響が小さく、重力ポテンシャルに応答して集まる。物質優勢期のハッブル半径内では密度の成長モードがスケール因子にほぼ比例する。'
+  acoustic:
+    - Photon–baryon acoustic oscillations
+    - 光子・バリオン音響振動
+    - 'c_s^2=1/[3(1+R_b)]'
+    - modes
+    - delta_g
+    - acoustics
+    - [sound-horizon, tight-coupling, monopole]
+    - 'acoustic oscillation sound speed baryon loading 音速 バリオン負荷'
+    - 'Photon pressure supplies a restoring force while baryons add inertia. Compare the density and velocity oscillations at fixed comoving wavenumber.'
+    - '光子の圧力が復元力を与え、バリオンが慣性を増す。共動波数を固定すると密度と速度の振動の位相を比較できる。'
+  bao:
+    - Baryon acoustic oscillations
+    - バリオン音響振動
+    - 'r_s(\tau_d)'
+    - space
+    - delta_b
+    - radial
+    - [fourier, acoustic, drag]
+    - 'BAO acoustic shell real space 殻 グリーン関数'
+    - 'An initially localized curvature perturbation launches a spherical acoustic disturbance. A radial Fourier transform of the baryon transfer reveals the acoustic shell in real space.'
+    - '局在した初期曲率摂動から球状の音波が広がる。バリオンの伝達関数を動径方向に Fourier 変換すると実空間の音響殻が現れる。'
+  tight-coupling:
+    - Tight coupling
+    - 密結合近似
+    - '\dot\kappa\gg k,\mathcal H'
+    - modes
+    - v_b
+    - opacity
+    - [acoustic, diffusion, quadrupole]
+    - 'TCA Thomson rate tight coupling 強結合'
+    - 'Frequent Thomson scattering keeps the photon and baryon velocities close and suppresses higher photon moments. The finite mean free path allows a small quadrupole to develop.'
+    - '頻繁な Thomson 散乱によって光子とバリオンの速度がそろい、光子の高次多重極子が抑えられる。有限の平均自由行程によって小さな四重極子が生じる。'
+  streaming:
+    - Free streaming
+    - 自由飛行
+    - '\Theta^{\prime}+ik\mu\Theta=0'
+    - sky
+    - sT3
+    - hierarchy
+    - [hierarchy, neutrinos, recombination]
+    - 'free streaming collisionless 自由流'
+    - 'In the absence of scattering and metric sources, individual directions acquire different propagation phases. Projection onto angular moments transfers power to finer angular structure.'
+    - '散乱と計量による源がなければ、進行方向ごとに異なる位相が蓄積する。角度多重極子に射影すると、分布に細かい角度構造が生じる様子が分かる。'
+  neutrinos:
+    - Free-streaming neutrinos
+    - 自由飛行するニュートリノ
+    - '\sigma_\nu'
+    - modes
+    - shear_ur
+    - tensor
+    - [stress, streaming, tensor]
+    - 'massless neutrino ur ν ニュートリノ減衰'
+    - 'Massless neutrinos develop anisotropic stress as they stream across a wavelength. Their tensor stress feeds back on gravitational waves, reducing their amplitude after Hubble entry.'
+    - '無質量ニュートリノは波長を横切る間に異方性応力を生じる。テンソル応力は重力波に作用し、ハッブル半径に入った後の振幅を下げる。'
+radiation:
+  monopole:
+    - Photon temperature monopole
+    - 光子の温度単極子
+    - '\Theta_0=\delta_\gamma/4'
+    - sky
+    - sT0
+    - moments
+    - [density, dipole, sw]
+    - 'monopole Theta0 Θ0 l=0 単極子 平均温度'
+    - 'At a fixed event the angular average of the fractional temperature perturbation sets the photon density perturbation. A blackbody energy density scales as the fourth power of temperature.'
+    - '時空の一点で方向平均した温度揺らぎ。黒体放射のエネルギー密度は温度の 4 乗に比例するため、光子の密度コントラストの 1/4 に等しい。'
+  dipole:
+    - Photon temperature dipole
+    - 光子の温度双極子
+    - '\Theta_1=\theta_\gamma/(3k)'
+    - sky
+    - sT1
+    - moments
+    - [velocity, monopole, doppler]
+    - 'dipole Theta1 Θ1 l=1 bulk velocity 双極子'
+    - 'Opposite photon directions have opposite temperature perturbations. Their first angular moment gives a net momentum density. In a real plane wave its spatial phase is in quadrature with the monopole.'
+    - '反対向きに進む光子の温度が逆符号にずれる分布。その角度一次モーメントが正味の運動量密度を与える。実平面波では単極子と空間位相が四分の一周期ずれる。'
+  quadrupole:
+    - Photon temperature quadrupole
+    - 光子の温度四重極子
+    - '\Theta_2=\sigma_\gamma/2'
+    - sky
+    - sT2
+    - moments
+    - [stress, scattering, sky-quadrupole, polarization]
+    - 'quadrupole Theta2 Θ2 Θ₂ F2 shear_g photon l=2 四重極子 異方性応力'
+    - 'At fixed position and time, project the directional temperature on the second angular harmonic. A scalar plane wave has equal signs along the two poles and the opposite sign around its equator. This moment carries shear and can generate polarization through Thomson scattering.'
+    - '位置と時刻を固定し、進行方向ごとの温度を角度の二次成分へ射影した量。スカラー平面波では両極が同符号、赤道帯が逆符号になる。この成分は異方性応力を担い、Thomson 散乱を通じて偏光を生みうる。'
+  octupole:
+    - Temperature octupole and higher moments
+    - 温度八重極子と高次多重極子
+    - '\Theta_3,\ldots,\Theta_8'
+    - sky
+    - sT3
+    - hierarchy
+    - [streaming, hierarchy, quadrupole]
+    - 'higher moments octupole multipole l=3 Θ3 八重極子 多重極子 高次'
+    - 'Each order resolves a different angular pattern at the same event. Select an order to compare its plane wave with the angular pattern at a point, then follow the amplitude of that order in the cosmological model.'
+    - '同じ位置・時刻の方向分布を異なる次数で分解する。次数を選ぶと、平面波とその一点での角度分布を比較し、その次数の振幅が宇宙論モデルでどう変化するかをたどれる。'
+  hierarchy:
+    - Photon Boltzmann hierarchy
+    - 光子の Boltzmann 階層
+    - '\Theta_\ell(k,\tau)'
+    - sky
+    - sT4
+    - hierarchy
+    - [monopole, dipole, quadrupole, streaming]
+    - 'Boltzmann multipole l ell ℓ hierarchy Legendre ルジャンドル 階層方程式'
+    - 'For one spatial Fourier mode the Boltzmann equation is a coupled system for the angular moments. Free streaming couples neighboring temperature moments and scattering creates and damps angular structure.'
+    - '各空間 Fourier モードの Boltzmann 方程式を角度モーメントの連立方程式として表す。自由飛行は隣り合う温度多重極子を結び、散乱は角度構造の生成と減衰を担う。'
+  polarization:
+    - Linear polarization and Stokes parameters
+    - 直線偏光と Stokes パラメータ
+    - 'Q\pm iU'
+    - sky
+    - sE2
+    - spin
+    - [electric, magnetic, scattering, svt]
+    - 'Stokes Q U spin 2 polarization 偏光 スピン 基底'
+    - 'For each propagation direction, choose two transverse axes. The linear polarization angle is half the phase of the complex Stokes combination, so polarization is drawn as an unoriented line.'
+    - '各進行方向に垂直な二軸を選ぶ。直線偏光の角度は複素 Stokes 量の偏角の半分であり、偏光の向きは矢印のない線分で表す。'
+  electric:
+    - E polarization
+    - E モード偏光
+    - 'E_\ell^{(m)}'
+    - sky
+    - sE2
+    - spin
+    - [polarization, magnetic, scattering]
+    - 'E mode parity electric EE TE 電気型 偶パリティ'
+    - 'Decompose the spin-two polarization field on the direction sphere. The electric-type multipole has the same parity as the temperature multipole of the same order.'
+    - '方向球上のスピン 2 偏光場を分解したとき、電気型多重極子は同じ次数の温度多重極子と同じパリティを持つ。'
+  magnetic:
+    - B polarization
+    - B モード偏光
+    - 'B_\ell^{(m)}'
+    - sky
+    - tB2
+    - spin
+    - [tensor, electric, lensing]
+    - 'B mode magnetic BB handedness 磁気型 奇パリティ'
+    - 'Magnetic-type polarization has opposite parity to the electric type at the same order. Tensor modes generate it by free streaming. Lensing also converts part of a scalar E pattern into B on the observed sky.'
+    - '磁気型偏光のパリティは同じ次数の電気型と反対になる。テンソルモードでは自由飛行によって生じる。観測天球では重力レンズもスカラー起源の E の一部を B に変換する。'
+  scattering:
+    - Thomson scattering source
+    - Thomson 散乱の偏光源
+    - 'P^{(m)}=(\Theta_2^{(m)}-\sqrt6 E_2^{(m)})/10'
+    - geometry
+    - sT2
+    - scattering
+    - [quadrupole, electric, polarization]
+    - 'Thomson scattering source Pi Π 偏光の生成 トムソン散乱'
+    - 'The quadrupoles of incident intensity and polarization determine the polarized scattered light. Select an outgoing direction to see how contributions from the incident sky add up.'
+    - '入射光の強度と偏光の四重極子が散乱光の偏光を決める。出射方向を選ぶと、入射光の各方向からの寄与とその総和を比較できる。'
+observation:
+  visibility:
+    - Visibility and last scattering
+    - 可視度関数と最終散乱
+    - 'g(\tau)=\dot\kappa e^{-\kappa}'
+    - background
+    - visibility
+    - opacity
+    - [recombination, los, reionization]
+    - 'visibility optical depth opacity g κ 光学的厚さ'
+    - 'The last-scattering probability density per conformal time is the local scattering rate times the probability of reaching the observer without scattering again.'
+    - '共形時間あたりの最終散乱確率密度。局所での散乱率に、そこから観測者まで再び散乱せずに届く確率を掛けたもの。'
+  reionization:
+    - Reionization
+    - 再電離
+    - '\tau_{\rm reio}'
+    - cmb
+    - ee_reio
+    - opacity
+    - [visibility, electric, quadrupole]
+    - 'reionization bump optical depth 再電離バンプ'
+    - 'Free electrons at late times scatter an already anisotropic radiation field. This adds a large-angular-scale contribution to the observed polarization.'
+    - '晩期に増えた自由電子が、すでに異方性を持つ放射を散乱する。観測偏光に大角度スケールの寄与が加わる。'
+  los:
+    - Line-of-sight projection
+    - 視線方向積分
+    - '\Delta^T_\ell(k)=\int S_T(k,\tau)j_\ell[k(\tau_0-\tau)]\,\mathrm d\tau'
+    - cmb
+    - tt
+    - projection
+    - [sky-quadrupole, sw, doppler, isw]
+    - 'LOS line of sight projection spherical Bessel 視線 射影 球ベッセル'
+    - 'Time-dependent sources for each wavenumber are projected to an angular multipole at the observation event. A range of spatial wavenumbers contributes to one angular scale.'
+    - '各波数の時間依存する源を、観測時点の角度多重極子へ射影する。一つの角度スケールには幅を持った空間波数域が寄与する。'
+  sw:
+    - Ordinary Sachs–Wolfe effect
+    - 通常の Sachs–Wolfe 効果
+    - '\Theta_0+\psi'
+    - modes
+    - Theta0psi
+    - projection
+    - [monopole, potential, los]
+    - 'Sachs Wolfe SW intrinsic gravitational redshift 固有温度 重力赤方偏移'
+    - 'The intrinsic temperature and the gravitational redshift at emission enter the last-scattering temperature source together.'
+    - '放射時の固有温度揺らぎと重力赤方偏移が組み合わさり、最終散乱面の温度源に寄与する。'
+  doppler:
+    - Doppler contribution
+    - Doppler 項
+    - '\hat{\mathbf n}\cdot\mathbf v_b'
+    - cmb
+    - tt_dop
+    - projection
+    - [velocity, dipole, los]
+    - 'doppler baryon velocity ドップラー'
+    - 'Moving electrons imprint a directional temperature shift when photons scatter. The baryon velocity projects differently from the intrinsic temperature source.'
+    - '運動する電子による散乱が方向依存の温度変化を生む。バリオン速度の射影は固有温度源の射影と異なる。'
+  isw:
+    - Integrated Sachs–Wolfe effect
+    - 積分 Sachs–Wolfe 効果
+    - '\int e^{-\kappa}(\phi^{\prime}+\psi^{\prime})\,\mathrm d\tau'
+    - cmb
+    - tt_isw_late
+    - projection
+    - [potential, equality, los]
+    - 'ISW late early changing potential 積分SW'
+    - 'Time-varying potentials along the photon path change the energy received today. Radiation near equality and dark energy at late times give distinct contributions.'
+    - '光子の経路上で重力ポテンシャルが時間変化すると、現在受け取るエネルギーが変わる。等密度期前後の放射と晩期の暗黒エネルギーが異なる寄与を与える。'
+  sky-quadrupole:
+    - Observed CMB quadrupole and angular power
+    - 観測 CMB の四重極子と角度パワー
+    - 'C_2^{TT}=\langle |a_{2m}^{T}|^2\rangle'
+    - cmb
+    - tt
+    - power
+    - [quadrupole, los, lensing]
+    - 'C2 Cℓ Cl TT EE TE angular power spectrum sky quadrupole 天球 スペクトル'
+    - 'The observed sky has five temperature coefficients at order two. The theoretical angular power is their ensemble variance. It integrates over the primordial spatial modes and their radiation transfer to the observer.'
+    - '観測天球の温度四重極子には五つの係数がある。理論角度パワーは各係数のアンサンブル分散で、初期空間モードの分布と観測者までの伝達を通じて決まる。'
+  lensing:
+    - Gravitational lensing of the CMB
+    - CMB の重力レンズ
+    - '\hat{\mathbf n}\mapsto\hat{\mathbf n}+\nabla\varphi'
+    - cmb
+    - lensed_bb
+    - lensing
+    - [magnetic, potential, los]
+    - 'lensing deflection phi BB 重力レンズ 偏向'
+    - 'Foreground gravitational potentials deflect photon trajectories. Remapping the primary sky smooths the acoustic peaks and transfers electric polarization into magnetic polarization.'
+    - '前景の重力ポテンシャルが光路を曲げる。一次 CMB の天球上の位置がずれることで音響ピークがなだらかになり、電気型偏光の一部が磁気型に移る。'

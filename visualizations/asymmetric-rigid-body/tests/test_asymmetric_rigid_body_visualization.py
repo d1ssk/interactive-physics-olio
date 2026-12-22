@@ -90,6 +90,6 @@ def test_browser_physics_invariants() -> None:
         pytest.skip("Node.js is not installed")
     test_file = Path(__file__).with_name("physics.test.mjs")
     subprocess.run(
-        [node, "--experimental-default-type=module", "--test", str(test_file)],
+        [node, "--test", str(test_file)],
         check=True,
     )

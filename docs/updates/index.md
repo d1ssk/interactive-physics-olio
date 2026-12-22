@@ -3,6 +3,10 @@
 Newly published and revised articles are listed by update date, newest first. Entries sharing a
 date follow the field order on the home page and then their order within each field.
 
+## December 11, 2026
+
+- [Time Evolution of Cosmological Perturbations and the CMB](../cosmology/cosmological-perturbations/?view=space) — Cosmology
+
 ## October 10, 2026
 
 - [Quantum Fluctuations in Single-Field Slow-Roll Inflation](../cosmology/slow-roll-inflation-squeezing/) — Cosmology

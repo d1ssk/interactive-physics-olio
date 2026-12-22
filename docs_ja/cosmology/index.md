@@ -24,3 +24,8 @@
 
 - **[単一場 slow-roll インフレーションの量子揺らぎ](slow-roll-inflation-squeezing/)**<br>
   Starobinsky・単項式・べき乗則の背景で解く曲率摂動とテンソル摂動
+
+## 線形摂動論
+
+- **[宇宙摂動の時間発展とCMB](cosmological-perturbations/?view=space)**<br>
+  モード別・実空間での諸成分揺らぎの時間発展、散乱と偏光、CMB への射影

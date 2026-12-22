@@ -1,0 +1,79 @@
+# Each paragraph pair accompanies the same mathematical step in either language.
+expansion:
+  - [Expansion and comoving scales, 膨張と共動スケール]
+  - ['H^2=H_0^2(\Omega_r a^{-4}+\Omega_m a^{-3}+\Omega_\Lambda)', 'Conservation of particle number gives a volume dilution. Radiation loses another factor of the scale factor through redshift. In a flat universe their sum sets the expansion rate.', '粒子数保存による体積希釈に加え、放射は赤方偏移でエネルギーを失う。平坦な宇宙では、これらと宇宙定数の密度の和が膨張率を決める。']
+  - ['\tau(a)=\int_0^a\frac{\mathrm da}{a^2H(a)},\qquad k=\mathcal H(a)', 'Integrating the light travel time gives the particle horizon. Compare the gradient scale with the instantaneous expansion rate to locate Hubble crossing.', '光の伝播時間の積分は粒子的地平線を与える。勾配のスケールとその時刻の膨張率を比べると、ハッブル半径を横切る時期が得られる。']
+acoustics:
+  - [The acoustic and diffusion scales, 音響スケールと拡散スケール]
+  - ['R_b=3\rho_b/(4\rho_\gamma),\qquad c_s^2=1/[3(1+R_b)]', 'Under tight coupling both species share a velocity. Photon pressure responds to compression while the inertia includes the baryons. Dividing the pressure response by the total density response gives the effective sound speed.', '密結合では両成分が一つの速度で動く。圧縮に対する圧力応答は光子が担い、慣性にはバリオンも加わる。圧力変化を全密度の変化で割ると有効音速を得る。']
+  - ['kr_s= k\int c_s\,\mathrm d\tau,\qquad k_D^{-2}=\int\frac{R_b^2/(1+R_b)+16/15}{6(1+R_b)\dot\kappa}\,\mathrm d\tau', 'The integrated sound speed sets the phase. Velocity slip and shear introduce a diffusive envelope; this expansion is meaningful during tight coupling. The sound-horizon overlay ends at drag.', '音速の積分が振動の位相を決める。速度差と放射のシアは拡散による減衰を生む。この展開は密結合時に意味を持つ。音響地平線の補助線は抗力時期で止める。']
+opacity:
+  - [Optical depth and the last scattering event, 光学的厚さと最後の散乱]
+  - ['\dot\kappa=a n_e\sigma_T>0,\qquad \kappa(\tau)=\int_\tau^{\tau_0}\dot\kappa\,\mathrm d\tau', 'The rate is positive in our notation. Integrating the rate over the remaining path gives the optical depth from the event to the observer.', 'ここで点付きの記号は正の散乱率を表す。観測時刻までの経路に沿った散乱率の積分が光学的厚さになる。']
+  - ['g=\frac{\mathrm d}{\mathrm d\tau}e^{-\kappa}=\dot\kappa e^{-\kappa}', 'Differentiating the survival probability gives a density per unit conformal time. Recombination produces a narrow peak. Reionization adds a broad late contribution.', '無散乱確率を微分すると共形時間あたりの確率密度を得る。再結合で鋭いピークができ、再電離によって幅広い晩期の寄与が加わる。']
+gauge:
+  - [Density on comoving slices, 共動切片での密度]
+  - ['\bar\rho_i^{\prime}=-3\mathcal H(1+w_i)\bar\rho_i', 'A shift in the time assigned to an event changes its background density. Background energy conservation fixes the coefficient of this shift.', '事象に割り当てる時刻をずらすと背景密度も変わる。その変化量は背景のエネルギー保存則で決まる。']
+  - ['\Delta_i=\delta_i+3\mathcal H(1+w_i)\theta_i/k^2', 'Changing from Newtonian to species-comoving slicing cancels its velocity potential. The corresponding density change is the second term. The result can be small even when the individual terms are large.', 'Newton 切片から各成分の共動切片に移ると、その成分の速度ポテンシャルが消える。これに伴う密度変化が第 2 項であり、両項が大きくても和は小さくなりうる。']
+synchronous:
+  - [Synchronous and Newtonian variables, 同期ゲージと Newton ゲージ]
+  - ['\alpha=(h^{\prime}+6\eta^{\prime})/(2k^2),\quad \psi=\alpha^{\prime}+\mathcal H\alpha,\quad \phi=\eta-\mathcal H\alpha', 'The synchronous scalar metric has a trace and a traceless part. The time shift obtained from them removes the scalar shear to give the two Newtonian potentials.', '同期ゲージのスカラー計量のトレースと無跡部分から時間のずれを求める。これでスカラーシアを消すと Newton ゲージの二つのポテンシャルを得る。']
+  - ['\delta_c^{\rm syn}=\Delta_c=\delta_c^{\rm N}+3\mathcal H\theta_c^{\rm N}/k^2', 'Choosing the CDM-comoving synchronous frame gives a density directly comparable to the reconstructed comoving density. Normalize both curves at the same epoch to compare evolution.', 'CDM 共動の同期座標を選べば、そこでの密度を再構成した共動密度と直接比較できる。両曲線を同じ時期で規格化すると発展の形を比較できる。']
+einstein:
+  - [Metric conventions and anisotropic stress, 計量の規約と異方性応力]
+  - ['\mathrm ds^2=a^2[-(1+2\psi)\,\mathrm d\tau^2+(1-2\phi)\,\mathrm d\mathbf x^2]', 'The potentials perturb the lapse and spatial curvature in conformal Newtonian coordinates. This sign convention makes the time potential negative in a sub-Hubble potential well.', '共形 Newton 座標で時間成分と空間曲率の摂動をこのように定義する。この符号ではハッブル半径内のポテンシャル井戸で時間成分のポテンシャルが負になる。']
+  - ['k^2(\phi-\psi)=12\pi G a^2\sum_i(\bar\rho_i+\bar p_i)\sigma_i', 'The traceless spatial Einstein equation relates gravitational slip to shear. Isotropic perfect fluids alone give equal potentials.', 'Einstein 方程式の空間無跡部分が二つのポテンシャルの差をシアに結び付ける。等方的な完全流体だけなら両者は一致する。']
+fluids:
+  - [Continuity and momentum, 連続の式と運動方程式]
+  - ['\delta_c^{\prime}=-\theta_c+3\phi^{\prime},\qquad \theta_c^{\prime}=-\mathcal H\theta_c+k^2\psi', 'Compression raises the CDM density and the perturbation of spatial volume supplies the metric term. Momentum redshifts as the universe expands and responds to the potential gradient.', '収縮により CDM の密度が増え、空間体積の摂動が計量の項を与える。運動量は膨張に伴って赤方偏移し、ポテンシャルの勾配に応答する。']
+  - ['\delta_\gamma^{\prime}=-4\theta_\gamma/3+4\phi^{\prime}', 'Radiation also changes energy on compression. Its extra enthalpy yields the factor four thirds. Thomson drag transfers momentum between the photons and baryons.', '放射では圧縮によって粒子あたりのエネルギーも変わり、エンタルピーに由来する 4/3 が現れる。Thomson 抗力は光子とバリオンの間で運動量を交換する。']
+initial:
+  - [Curvature normalization, 初期曲率による規格化]
+  - ['(\bar\rho+\bar p)\theta_{\rm tot}=\sum_i(\bar\rho_i+\bar p_i)\theta_i', 'Sum the momentum densities to obtain the total velocity divergence. For a common local time shift the initial species density perturbations are proportional to their enthalpies.', '各成分の運動量密度の和から全速度発散を求める。初期の時刻のずれが共通なら密度摂動はそれぞれのエンタルピーに比例する。']
+  - ['\mathcal R=-\phi-\mathcal H\theta_{\rm tot}/k^2,\qquad \mathcal R_{\rm ini}=+1', 'Rescale each transfer at its initial super-Hubble time. Power spectra subsequently weight squared transfers with the primordial curvature spectrum.', 'ハッブル半径を超える初期時刻で各波数の伝達関数を規格化する。角度スペクトルを求める段階では、伝達関数の積に原始曲率のパワーを掛ける。']
+plane-wave:
+  - ['Position, phase and momentum direction', 位置・位相・運動量方向]
+  - ['\mu=\hat{\mathbf k}\cdot\hat{\mathbf n},\qquad \xi=\mathbf k\cdot\mathbf x', 'Moving the sampling point changes the spatial phase. Turning a photon at that point changes its angle on the local direction sphere. These operations affect different arguments of the distribution.', '標本点を移動させると空間位相が変わる。同じ点で光子の向きを変えると方向球上の角度が変わる。二つの操作は分布の異なる引数を動かす。']
+  - ['\Theta(\mathbf x,\hat{\mathbf n},\tau)=\Re\!\bigl[e^{i\xi}\allowbreak\sum_\ell(-i)^\ell(2\ell+1)\Theta_\ell P_\ell(\mu)\bigr]', 'The real part supplies the real plane wave. For an ensemble of modes, rotate each angular pattern to the common spatial frame and then sum with the phases of the same realization.', '実部を取ると実平面波が得られる。複数モードでは各角度パターンを共通の空間座標に回転し、同一の実現の位相で重ね合わせる。']
+helicity:
+  - [Rotations around the wavevector, 波数ベクトルのまわりの回転]
+  - ['Y_\ell^m(\vartheta,\varphi)\propto e^{im\varphi}', 'Align the polar axis with the wavevector. The azimuthal phase acquired under rotations classifies scalar, transverse-vector and transverse-traceless tensor modes.', '極軸を波数ベクトルに合わせる。この軸のまわりの回転で得る方位角の位相が、スカラー・横ベクトル・横波無跡テンソルを分類する。']
+  - ['{}_sG_\ell^m=(-i)^\ell\sqrt{4\pi/(2\ell+1)}\;{}_sY_\ell^m\,e^{i\mathbf k\cdot\mathbf x}', 'Temperature has spin zero. Linear polarization uses spin-weighted harmonics; spin concerns the choice of transverse axes for a photon, while helicity labels rotations about the wavevector.', '温度のスピンは 0。直線偏光にはスピン重み付き調和関数を用いる。スピンは光子の横基底の取り方に関係し、ヘリシティは波数ベクトルのまわりの回転を分類する。']
+tensor:
+  - [Propagation and neutrino damping, 重力波の伝播とニュートリノ減衰]
+  - ['h^{\prime\prime}+2\mathcal Hh^{\prime}+k^2 h=16\pi G a^2\Pi^{\rm TT}', 'The wave term produces oscillations after Hubble entry while expansion damps the amplitude. The transverse traceless part of the species stress acts as a source.', 'ハッブル半径に入ると波動項による振動が始まり、膨張によって振幅が減衰する。各成分の応力の横波無跡部分が源になる。']
+  - ['h_{\rm plot}=h/h_{\rm ini}', 'Both evolutions retain the same background radiation. The comparison switches the tensor neutrino response off. The photon angular hierarchy is normalized per unit initial tensor metric amplitude.', '比較する二つの発展で背景の放射密度をそろえ、ニュートリノのテンソル応答の有無を切り替える。光子の角度階層は初期テンソル計量振幅あたりで規格化する。']
+radial:
+  - [From a localized seed to an acoustic shell, 局在した揺らぎから音響殻へ]
+  - ['\mathcal R(r)=e^{-r^2/(2s^2)},\qquad \mathcal R(k)=(2\pi s^2)^{3/2}e^{-k^2s^2/2}', 'A Gaussian initial curvature peak contains a continuous band of wavevectors with correlated phases. Spherical symmetry reduces the three-dimensional transform to a radial integral.', 'Gauss 型の初期曲率ピークは、位相がそろった連続的な波数帯を含む。球対称性により三次元 Fourier 変換は動径積分に帰着する。']
+  - ['X(r,\tau)=\int_0^\infty\frac{k^2\,\mathrm dk}{2\pi^2}\,\mathcal R(k)T_X(k,\tau)j_0(kr)', 'The transfer interpolated between sampled wavenumbers evolves the peak. The expanding baryon feature and the central cold dark matter response can be compared at the same time.', '標本化した波数間で補間した伝達関数によってピークを発展させる。同じ時刻で、広がるバリオンの音響殻と中心付近の暗黒物質の応答を比較できる。']
+moments:
+  - [From the radiation distribution to the quadrupole, 放射分布から温度四重極子へ]
+  - ['\Theta_\ell=\frac{i^\ell}{2}\int_{-1}^1 P_\ell(\mu)\Theta(k,\mu)\,\mathrm d\mu', 'Hold the wavenumber and time fixed. Legendre orthogonality isolates one moment of the Fourier-space temperature. For a scalar quadrupole the poles have equal signs and the equator has the opposite sign.', '波数と時刻を固定する。Legendre 多項式の直交性によって Fourier 空間の温度分布から一つの次数が取り出せる。スカラー四重極子では両極が同符号、赤道が逆符号となる。']
+  - ['F_{\gamma\ell}=4\Theta_\ell,\quad F_{\gamma2}=2\sigma_\gamma,\quad \Theta_\ell^{(0)}=(2\ell+1)\Theta_\ell', 'The brightness perturbation is four times the temperature perturbation. CLASS shear is half the brightness quadrupole. Hu–White TAM absorbs the Legendre multiplicity into the coefficient. Thus the three quoted quadrupoles can have different numerical amplitudes for identical radiation.', '輝度揺らぎは温度揺らぎの 4 倍で、CLASS のシアは輝度四重極子の半分。Hu–White の全角運動量規約では Legendre 展開の多重度を係数に含める。同じ放射分布でも規約ごとに数値が変わる。']
+hierarchy:
+  - [Why neighboring moments couple, 隣り合う次数が結合する理由]
+  - ['(2\ell+1)\mu P_\ell=(\ell+1)P_{\ell+1}+\ell P_{\ell-1}', 'For a plane wave the streaming operator multiplies the directional distribution by the cosine of the angle to its wavevector. The Legendre recurrence contains only the two neighboring orders.', '平面波の自由飛行項は、方向分布に波数と運動量のなす角の余弦を掛ける。Legendre 多項式の漸化式には隣り合う二つの次数だけが現れる。']
+  - ['\Theta_\ell^{\prime}=\frac{k}{2\ell+1}[\ell\Theta_{\ell-1}-(\ell+1)\Theta_{\ell+1}]\allowbreak-\dot\kappa\Theta_\ell\quad(\ell\ge3)', 'Projection gives streaming plus collisional damping for scalar temperature. Low orders also have metric, velocity and scattering sources. The displayed angular reconstruction retains orders through eight; the numerical solver evolves a longer hierarchy.', '射影するとスカラー温度の高次成分には自由飛行と散乱減衰が残る。低次成分には計量・速度・散乱源も加わる。図の再構成は 8 次まで、数値解はより高次まで発展させている。']
+spin:
+  - [Stokes parameters in a common basis, 共通基底での Stokes パラメータ]
+  - ['(Q+iU)_{\rm new}=e^{-2i\beta}(Q+iU)_{\rm old}', 'Rotating the transverse coordinate axes by an angle rotates the Stokes combination by twice that angle in the opposite sense. Each plane wave must first be expressed in a common transverse basis before addition.', '横基底を回すと複素 Stokes 量の位相は反対向きにその 2 倍回る。複数の平面波を加える前に、各寄与を同じ横基底で表す必要がある。']
+  - ['Q\pm iU=\sum_{\ell m}(E_\ell^{(m)}\pm iB_\ell^{(m)})\,{}_{\pm2}G_\ell^m', 'Spin-weighted projection separates the two parity sectors. A scalar plane wave has axial and reflection symmetry and generates only E at linear order. Tensor helicities can support both.', 'スピン重み付き基底への射影でパリティの違う二成分を分ける。線形のスカラー平面波は軸対称性と鏡映対称性から E のみを生成し、テンソルでは両方が生じうる。']
+  - ['E_2^{(0)}=-5\sqrt6(G_0+G_2)/24', 'In the scalar wave-aligned basis, CLASS also represents Stokes Q using ordinary Legendre brightness coefficients. Projecting the spin-two electric quadrupole against the factor one minus the squared direction cosine selects the monopole and quadrupole of that Legendre expansion. Its coefficient differs from a single Legendre polarization moment.', '波数に合わせたスカラー基底では、CLASS は Stokes Q を通常の Legendre 輝度係数でも表す。電気型四重極子のスピン 2 基底で射影すると、方向余弦の二乗を 1 から引いた重みにより、Legendre 展開の単極子と四重極子の両方が選ばれる。']
+scattering:
+  - [Quadrupolar illumination and scattered polarization, 入射四重極子と散乱偏光]
+  - ['M_{ij}=\langle\Theta (e_{\theta i}e_{\theta j}+e_{\varphi i}e_{\varphi j})\allowbreak+Q(e_{\theta i}e_{\theta j}-e_{\varphi i}e_{\varphi j})\allowbreak+U(e_{\theta i}e_{\varphi j}+e_{\varphi i}e_{\theta j})\rangle_{\hat n}', 'Average the incident radiation tensor over incoming directions. Thomson scattering projects this tensor on the outgoing transverse plane. Its traceless quadrupole produces linear polarization.', '入射放射のテンソルを全方向で平均する。Thomson 散乱はこれを出射方向に垂直な面へ射影する。その無跡四重極子が直線偏光を作る。']
+  - ['P^{(m)}=(\Theta_2^{(m)}-\sqrt6 E_2^{(m)})/10,\quad (\Theta_2,E_2,B_2)_{\rm out}^{(m)}=(1,-\sqrt6,0)P^{(m)}', 'In the Hu–White convention the intensity and electric quadrupoles enter a single combination. Isotropic illumination also survives as a temperature monopole. Higher incident moments have zero scattered-in projection for electrons at rest.', 'Hu–White 規約では温度と電気型の四重極子が一つの組合せで入る。等方な入射光は温度単極子としても残る。静止電子による散乱流入項への高次入射多重極子の射影はゼロになる。']
+projection:
+  - [Radiation sources and their projection, 放射の源と角度射影]
+  - ['x=k(\tau_0-\tau),\qquad \Delta_\ell^T=\int \mathrm d\tau\,[S_0j_\ell(x)+S_vj_\ell^{\prime}(x)+\cdots]', 'A source at a fixed time is seen at its comoving distance. Projecting a plane wave onto the observed sky produces spherical Bessel functions. A directional velocity factor introduces a derivative of the radial function.', '各時刻の源はその共動距離に位置する。平面波を観測天球に射影すると球 Bessel 関数が現れ、速度の方向因子によって動径関数の微分が生じる。']
+  - ['S_{\rm SW}=g(\Theta_0+\psi),\qquad S_{\rm ISW}=e^{-\kappa}(\phi^{\prime}+\psi^{\prime})', 'The visibility weights the local emission term. Evolving potentials contribute along the whole transparent path. Contributions add as amplitudes before squaring, so their individual auto-powers do not sum to the total.', '局所放射項には可視度を掛ける。時間変化するポテンシャルは透明な伝播経路全体にわたって寄与する。二乗する前に振幅を加えるため、個別の自己パワーの和と全体のパワーには交差項の差がある。']
+  - ['\Delta_\ell^{E}(k)=\sqrt{\frac{(\ell+2)!}{(\ell-2)!}}\int\mathrm d\tau\;\frac{3g\Pi}{16}\frac{j_\ell(x)}{x^2},\quad \Pi=2\sigma_\gamma+G_0+G_2', 'For the scalar electric spectrum the spin-two projection changes the radial weight. The source includes polarized incident light. Recombination and reionization sample different epochs of the incident quadrupole.', 'スカラー電気型スペクトルではスピン 2 の射影により動径側の重みが変わる。源には入射偏光も含まれる。再結合と再電離は異なる時期の入射四重極子を拾う。']
+power:
+  - [From one local multipole to angular power, 局所多重極子と角度パワー]
+  - ['a_{\ell m}=\int \mathrm d\Omega\,Y_{\ell m}^*(\hat n)\,\Theta_{\rm sky}(\hat n)', 'At one observer, expand the sky in a fixed global angular basis. A local moment for an individual wavevector used a polar axis along that wavevector. Contributions from all wavevectors must be rotated and added.', '観測者の天球を一つの共通角度基底で展開する。各波数の局所多重極子はその波数を極軸としており、天球を得るにはすべての波数の寄与を回転して足す。']
+  - ['C_\ell^{XY}=4\pi\!\int\!\mathrm d\ln k\;\mathcal P_{\mathcal R}(k)\Delta_\ell^X(k)\Delta_\ell^Y(k),\quad \mathcal D_\ell=\ell(\ell+1)C_\ell/(2\pi)', 'Statistical isotropy makes the ensemble variance independent of azimuthal index. The plotted spectra include the squared mean CMB temperature for microkelvin units.', '統計的等方性によりアンサンブル分散は方位角の次数に依存しない。スペクトルには平均 CMB 温度の二乗を掛けて温度単位に換算した。']
+lensing:
+  - [Weak deflection and polarization mixing, 弱い偏向と偏光の混合]
+  - ['\varphi(\hat n)=-2\int_0^{\chi_*}\!\mathrm d\chi\;\frac{\chi_*-\chi}{\chi_*\chi}\,\frac{\phi+\psi}{2}', 'Integrate the Weyl potential on the unperturbed ray in a flat universe. Its angular gradient is the deflection field. The distance kernel suppresses lenses at the source.', '平坦な宇宙で摂動のない光路に沿って Weyl ポテンシャルを積分する。その角度勾配が偏向場で、距離の重みは光源近傍のレンズの寄与を抑える。']
+  - ['\widetilde T(\hat n)=T(\hat n+\nabla\varphi)', 'Remap the temperature and parallel-transport polarization to the observed direction. The angular correlations then include mode mixing. The tabulated lens spectrum uses linear matter perturbations.', '温度を偏向後の方向に写し、偏光は平行移動して比較する。角度相関には異なるモードの混合が現れる。掲載したレンズの計算には線形の物質摂動を使用した。']

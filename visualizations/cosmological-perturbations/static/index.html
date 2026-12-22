@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Time Evolution of Cosmological Perturbations and the CMB</title>
+    <link rel="icon" href="../../assets/images/favicon.svg" />
+    <link rel="stylesheet" href="visualization-theme.css" />
+    <script src="visualization-theme.js"></script>
+    <link rel="stylesheet" href="lab.css" />
+    <script>
+      window.MathJax = {
+        tex: { inlineMath: [["\\(", "\\)"]] },
+        svg: { fontCache: "local" },
+        startup: { typeset: false },
+      };
+    </script>
+    <script defer src="mathjax-tex-svg.js"></script>
+    <script defer src="PLOTLY_BUNDLE"></script>
+    <script type="application/json" id="figure-data-manifest" data-base="figure-data/">
+      FIGURE_MANIFEST
+    </script>
+    <script type="module" src="lab.mjs"></script>
+  </head>
+  <body>
+    <main>
+      <header class="mast">
+        <a id="brand-home" href="../../">Interactive Physics Olio</a
+        ><a id="locale-link" href="../../ja/cosmology/cosmological-perturbations/">日本語</a>
+      </header>
+      <h1>Time Evolution of Cosmological Perturbations and the CMB</h1>
+      <nav id="navigation"></nav>
+      <p id="loading" role="status"></p>
+      <p id="status" role="status" hidden></p>
+      <section id="index" hidden></section>
+      <section id="entry" hidden></section>
+      <section id="workspace" hidden>
+        <h2 id="view-title"></h2>
+        <p id="view-intro"></p>
+        <div id="controls"></div>
+        <div id="readout" aria-live="off"></div>
+        <div id="time-controls"></div>
+        <div id="figures"></div>
+        <div id="context"></div>
+      </section>
+      <section id="notes" hidden></section>
+    </main>
+  </body>
+</html>

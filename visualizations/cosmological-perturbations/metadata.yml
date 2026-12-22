@@ -1,0 +1,16 @@
+id: cosmological-perturbations
+title: Time Evolution of Cosmological Perturbations and the CMB
+title_ja: 宇宙摂動の時間発展とCMB
+field: cosmology
+topics:
+  - Cosmological perturbations
+  - Boltzmann hierarchy
+  - CMB polarization
+level:
+  - undergraduate
+  - graduate
+runtime: browser-static
+page: cosmology/cosmological-perturbations
+presentation: standalone
+summary: Evolution of perturbations in each component by Fourier mode and in real space, scattering and polarization, and projection onto the CMB sky.
+summary_ja: モード別・実空間での諸成分揺らぎの時間発展、散乱と偏光、CMB への射影
